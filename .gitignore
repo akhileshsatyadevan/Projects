@@ -1,3 +1,2 @@
-/.vscode
-/advanced
-/basics
+*.code-workspace
+
